@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IGDTUW Resource Bank - Free academic resources for IGDTUW students including notes, PYQs, syllabus, and placement materials." />
+  <title>IGDTUW Resource Bank</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+        <span class="logo-text">IGDTUW <span class="logo-accent">Resource Bank</span></span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#notes" class="nav-link">Notes</a></li>
+        <li><a href="#pyqs" class="nav-link">PYQs</a></li>
+        <li><a href="#syllabus" class="nav-link">Syllabus</a></li>
+        <li><a href="#placement" class="nav-link">Placement</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <i class="fas fa-star"></i> Free for All IGDTUW Students
+      </div>
+      <h1 class="hero-title">
+        IGDTUW<br />
+        <span class="gradient-text">Resource Bank</span>
+      </h1>
+      <p class="hero-description">
+        Your one-stop platform for notes, PYQs, syllabus, lab files, and placement resources.
+        No login required — just learn and grow.
+      </p>
+      <div class="hero-buttons">
+        <a href="#categories" class="btn btn-primary">
+          <i class="fas fa-book-open"></i> Browse Resources
+        </a>
+        <a href="#search-section" class="btn btn-outline">
+          <i class="fas fa-search"></i> Search Resources
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="500">0</span><span>+</span>
+          <span class="stat-label">Resources</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="6">0</span><span>+</span>
+          <span class="stat-label">Branches</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="10000">0</span><span>+</span>
+          <span class="stat-label">Downloads</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="4">0</span><span></span>
+          <span class="stat-label">Years Covered</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-illustration">
+      <div class="floating-card card-a">
+        <i class="fas fa-file-pdf"></i>
+        <span>Notes PDF</span>
+      </div>
+      <div class="floating-card card-b">
+        <i class="fas fa-question-circle"></i>
+        <span>PYQs</span>
+      </div>
+      <div class="floating-card card-c">
+        <i class="fas fa-briefcase"></i>
+        <span>Placement</span>
+      </div>
+      <div class="hero-circle">
+        <i class="fas fa-university"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SEARCH SECTION ===== -->
+  <section class="search-section" id="search-section">
+    <div class="container">
+      <div class="search-box">
+        <div class="search-input-wrapper">
+          <i class="fas fa-search search-icon"></i>
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search for notes, PYQs, subjects, branches..."
+            class="search-input"
+            autocomplete="off"
+          />
+          <button class="search-clear" id="searchClear" aria-label="Clear search">
+            <i class="fas fa-times"></i>
+          </button>
+        </div>
+        <div class="search-filters">
+          <select id="filterType" class="filter-select">
+            <option value="">All Types</option>
+            <option value="notes">Notes</option>
+            <option value="pyq">PYQs</option>
+            <option value="syllabus">Syllabus</option>
+            <option value="books">Books</option>
+            <option value="lab">Lab Files</option>
+            <option value="placement">Placement</option>
+          </select>
+          <select id="filterBranch" class="filter-select">
+            <option value="">All Branches</option>
+            <option value="CSE">CSE</option>
+            <option value="IT">IT</option>
+            <option value="ECE">ECE</option>
+            <option value="EEE">EEE</option>
+            <option value="MAE">MAE</option>
+            <option value="Civil">Civil</option>
+          </select>
+          <select id="filterYear" class="filter-select">
+            <option value="">All Years</option>
+            <option value="1">1st Year</option>
+            <option value="2">2nd Year</option>
+            <option value="3">3rd Year</option>
+            <option value="4">4th Year</option>
+          </select>
+        </div>
+      </div>
+      <!-- Search Results -->
+      <div id="searchResults" class="search-results hidden"></div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES SECTION ===== -->
+  <section class="categories-section" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Explore</span>
+        <h2 class="section-title">Resource Categories</h2>
+        <p class="section-subtitle">Everything you need for your academic journey at IGDTUW</p>
+      </div>
+      <div class="categories-grid">
+        <a href="#notes" class="category-card" data-category="notes">
+          <div class="category-icon"><i class="fas fa-sticky-note"></i></div>
+          <h3>Notes</h3>
+          <p>Handwritten & typed notes for all subjects</p>
+          <span class="category-count" id="count-notes">0 resources</span>
+        </a>
+        <a href="#pyqs" class="category-card" data-category="pyq">
+          <div class="category-icon"><i class="fas fa-file-alt"></i></div>
+          <h3>PYQs</h3>
+          <p>Previous Year Question Papers with solutions</p>
+          <span class="category-count" id="count-pyq">0 resources</span>
+        </a>
+        <a href="#syllabus" class="category-card" data-category="syllabus">
+          <div class="category-icon"><i class="fas fa-list-alt"></i></div>
+          <h3>Syllabus</h3>
+          <p>Updated syllabus for all branches & years</p>
+          <span class="category-count" id="count-syllabus">0 resources</span>
+        </a>
+        <a href="#books" class="category-card" data-category="books">
+          <div class="category-icon"><i class="fas fa-book"></i></div>
+          <h3>Books</h3>
+          <p>Recommended textbooks & study materials</p>
+          <span class="category-count" id="count-books">0 resources</span>
+        </a>
+        <a href="#lab" class="category-card" data-category="lab">
+          <div class="category-icon"><i class="fas fa-flask"></i></div>
+          <h3>Lab Files</h3>
+          <p>Complete lab files & experiment records</p>
+          <span class="category-count" id="count-lab">0 resources</span>
+        </a>
+        <a href="#placement" class="category-card" data-category="placement">
+          <div class="category-icon"><i class="fas fa-briefcase"></i></div>
+          <h3>Placement Prep</h3>
+          <p>DSA sheets, aptitude, interview guides</p>
+          <span class="category-count" id="count-placement">0 resources</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RECENTLY ADDED ===== -->
+  <section class="recently-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">New</span>
+        <h2 class="section-title">Recently Added</h2>
+        <p class="section-subtitle">Latest resources uploaded to the platform</p>
+      </div>
+      <div class="resources-grid" id="recentGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== MOST POPULAR ===== -->
+  <section class="popular-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Trending</span>
+        <h2 class="section-title">Most Popular</h2>
+        <p class="section-subtitle">Top resources downloaded by students</p>
+      </div>
+      <div class="resources-grid" id="popularGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== NOTES SECTION ===== -->
+  <section class="resource-section" id="notes">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Study</span>
+        <h2 class="section-title"><i class="fas fa-sticky-note"></i> Notes</h2>
+        <p class="section-subtitle">Comprehensive notes for all subjects across branches</p>
+      </div>
+      <div class="resource-filters">
+        <div class="filter-group">
+          <button class="filter-btn active" data-section="notes" data-filter="year" data-value="">All Years</button>
+          <button class="filter-btn" data-section="notes" data-filter="year" data-value="1">1st Year</button>
+          <button class="filter-btn" data-section="notes" data-filter="year" data-value="2">2nd Year</button>
+          <button class="filter-btn" data-section="notes" data-filter="year" data-value="3">3rd Year</button>
+          <button class="filter-btn" data-section="notes" data-filter="year" data-value="4">4th Year</button>
+        </div>
+        <div class="filter-group">
+          <button class="filter-btn active" data-section="notes" data-filter="branch" data-value="">All Branches</button>
+          <button class="filter-btn" data-section="notes" data-filter="branch" data-value="CSE">CSE</button>
+          <button class="filter-btn" data-section="notes" data-filter="branch" data-value="IT">IT</button>
+          <button class="filter-btn" data-section="notes" data-filter="branch" data-value="ECE">ECE</button>
+          <button class="filter-btn" data-section="notes" data-filter="branch" data-value="EEE">EEE</button>
+          <button class="filter-btn" data-section="notes" data-filter="branch" data-value="MAE">MAE</button>
+        </div>
+      </div>
+      <div class="resources-grid" id="notesGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== PYQs SECTION ===== -->
+  <section class="resource-section alt-bg" id="pyqs">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Practice</span>
+        <h2 class="section-title"><i class="fas fa-file-alt"></i> Previous Year Papers</h2>
+        <p class="section-subtitle">Crack your exams with previous year question papers</p>
+      </div>
+      <div class="resource-filters">
+        <div class="filter-group">
+          <button class="filter-btn active" data-section="pyq" data-filter="year" data-value="">All Years</button>
+          <button class="filter-btn" data-section="pyq" data-filter="year" data-value="1">1st Year</button>
+          <button class="filter-btn" data-section="pyq" data-filter="year" data-value="2">2nd Year</button>
+          <button class="filter-btn" data-section="pyq" data-filter="year" data-value="3">3rd Year</button>
+          <button class="filter-btn" data-section="pyq" data-filter="year" data-value="4">4th Year</button>
+        </div>
+        <div class="filter-group">
+          <button class="filter-btn active" data-section="pyq" data-filter="branch" data-value="">All Branches</button>
+          <button class="filter-btn" data-section="pyq" data-filter="branch" data-value="CSE">CSE</button>
+          <button class="filter-btn" data-section="pyq" data-filter="branch" data-value="IT">IT</button>
+          <button class="filter-btn" data-section="pyq" data-filter="branch" data-value="ECE">ECE</button>
+          <button class="filter-btn" data-section="pyq" data-filter="branch" data-value="EEE">EEE</button>
+        </div>
+      </div>
+      <div class="resources-grid" id="pyqGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== SYLLABUS SECTION ===== -->
+  <section class="resource-section" id="syllabus">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Curriculum</span>
+        <h2 class="section-title"><i class="fas fa-list-alt"></i> Syllabus</h2>
+        <p class="section-subtitle">Official and updated syllabus for all programs</p>
+      </div>
+      <div class="resource-filters">
+        <div class="filter-group">
+          <button class="filter-btn active" data-section="syllabus" data-filter="branch" data-value="">All Branches</button>
+          <button class="filter-btn" data-section="syllabus" data-filter="branch" data-value="CSE">CSE</button>
+          <button class="filter-btn" data-section="syllabus" data-filter="branch" data-value="IT">IT</button>
+          <button class="filter-btn" data-section="syllabus" data-filter="branch" data-value="ECE">ECE</button>
+          <button class="filter-btn" data-section="syllabus" data-filter="branch" data-value="EEE">EEE</button>
+          <button class="filter-btn" data-section="syllabus" data-filter="branch" data-value="MAE">MAE</button>
+          <button class="filter-btn" data-section="syllabus" data-filter="branch" data-value="Civil">Civil</button>
+        </div>
+      </div>
+      <div class="resources-grid" id="syllabusGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== BOOKS SECTION ===== -->
+  <section class="resource-section alt-bg" id="books">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Library</span>
+        <h2 class="section-title"><i class="fas fa-book"></i> Books & Study Material</h2>
+        <p class="section-subtitle">Recommended textbooks and reference materials</p>
+      </div>
+      <div class="resources-grid" id="booksGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== LAB FILES SECTION ===== -->
+  <section class="resource-section" id="lab">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Practical</span>
+        <h2 class="section-title"><i class="fas fa-flask"></i> Lab Files</h2>
+        <p class="section-subtitle">Complete lab files and experiment records</p>
+      </div>
+      <div class="resource-filters">
+        <div class="filter-group">
+          <button class="filter-btn active" data-section="lab" data-filter="branch" data-value="">All Branches</button>
+          <button class="filter-btn" data-section="lab" data-filter="branch" data-value="CSE">CSE</button>
+          <button class="filter-btn" data-section="lab" data-filter="branch" data-value="IT">IT</button>
+          <button class="filter-btn" data-section="lab" data-filter="branch" data-value="ECE">ECE</button>
+          <button class="filter-btn" data-section="lab" data-filter="branch" data-value="EEE">EEE</button>
+        </div>
+      </div>
+      <div class="resources-grid" id="labGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== PLACEMENT SECTION ===== -->
+  <section class="resource-section alt-bg" id="placement">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Career</span>
+        <h2 class="section-title"><i class="fas fa-briefcase"></i> Placement Resources</h2>
+        <p class="section-subtitle">Crack your campus placements with these curated resources</p>
+      </div>
+      <div class="resource-filters">
+        <div class="filter-group">
+          <button class="filter-btn active" data-section="placement" data-filter="branch" data-value="">All</button>
+          <button class="filter-btn" data-section="placement" data-filter="branch" data-value="CSE">Tech</button>
+          <button class="filter-btn" data-section="placement" data-filter="branch" data-value="ECE">Core</button>
+          <button class="filter-btn" data-section="placement" data-filter="branch" data-value="All">General</button>
+        </div>
+      </div>
+      <div class="resources-grid" id="placementGrid"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about-section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-content reveal">
+          <span class="section-tag">About Us</span>
+          <h2 class="section-title">Built by Students,<br />For Students</h2>
+          <p>IGDTUW Resource Bank is a community-driven platform created to ensure every student at Indira Gandhi Delhi Technical University for Women has access to quality academic resources — completely free, no signup required.</p>
+          <p>We believe that knowledge should be accessible to all. Our platform aggregates notes, question papers, syllabi, and placement materials contributed by seniors and fellow students.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>100% Free — No hidden charges</span>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>No Login Required</span>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Community Verified Resources</span>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>Updated Every Semester</span>
+            </div>
+            <div class="about-feature">
+              <i class="fas fa-check-circle"></i>
+              <span>All Branches & All Years</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-cards reveal">
+          <div class="about-stat-card">
+            <i class="fas fa-users"></i>
+            <h3>Community Driven</h3>
+            <p>Resources contributed by IGDTUW students and alumni</p>
+          </div>
+          <div class="about-stat-card highlight">
+            <i class="fas fa-shield-alt"></i>
+            <h3>Verified Content</h3>
+            <p>All resources are reviewed before being listed</p>
+          </div>
+          <div class="about-stat-card">
+            <i class="fas fa-sync-alt"></i>
+            <h3>Regularly Updated</h3>
+            <p>New resources added every week based on demand</p>
+          </div>
+          <div class="about-stat-card highlight">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>Mobile Friendly</h3>
+            <p>Access resources from any device, anywhere</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTRIBUTE BANNER ===== -->
+  <section class="contribute-banner">
+    <div class="container">
+      <div class="banner-content">
+        <div class="banner-text">
+          <h2>Have Resources to Share?</h2>
+          <p>Help your fellow students by contributing notes, PYQs, or any study material.</p>
+        </div>
+        <a href="#contact" class="btn btn-white">
+          <i class="fas fa-upload"></i> Contribute Resources
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-subtitle">Have a resource to share or found an issue? Reach out!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email Us</h4>
+              <p>igdtuwresourcebank@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-github"></i></div>
+            <div>
+              <h4>Contribute on GitHub</h4>
+              <p>github.com/igdtuw-resource-bank</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fab fa-telegram"></i></div>
+            <div>
+              <h4>Telegram Community</h4>
+              <p>t.me/igdtuwresources</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>University</h4>
+              <p>IGDTUW, Kashmere Gate, Delhi - 110006</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="e.g., Priya Sharma" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="yourname@igdtuw.ac.in" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject">
+              <option value="">Select a subject</option>
+              <option value="contribute">Contribute Resources</option>
+              <option value="request">Request a Resource</option>
+              <option value="issue">Report an Issue</option>
+              <option value="feedback">General Feedback</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Describe what you'd like to share or request..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <div class="form-success hidden" id="formSuccess">
+            <i class="fas fa-check-circle"></i> Message sent! We'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="logo-icon"><i class="fas fa-graduation-cap"></i></div>
+            <span class="logo-text">IGDTUW <span class="logo-accent">Resource Bank</span></span>
+          </div>
+          <p>A free, community-driven academic resource platform for IGDTUW students.</p>
+          <div class="social-links">
+            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#notes">Notes</a></li>
+            <li><a href="#pyqs">PYQs</a></li>
+            <li><a href="#syllabus">Syllabus</a></li>
+            <li><a href="#placement">Placement</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#books">Books & Material</a></li>
+            <li><a href="#lab">Lab Files</a></li>
+            <li><a href="#placement">DSA Sheet</a></li>
+            <li><a href="#placement">Interview Prep</a></li>
+            <li><a href="#contact">Contribute</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Branches</h4>
+          <ul>
+            <li><a href="#notes">CSE</a></li>
+            <li><a href="#notes">Information Technology</a></li>
+            <li><a href="#notes">ECE</a></li>
+            <li><a href="#notes">EEE</a></li>
+            <li><a href="#notes">MAE & Civil</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="footerYear"></span> IGDTUW Resource Bank. Made with <i class="fas fa-heart"></i> by IGDTUW Students.</p>
+        <p class="footer-disclaimer">All resources are shared for educational purposes only.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
